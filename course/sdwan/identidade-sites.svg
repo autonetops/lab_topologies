@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="560" fill="#0b1220"/>
+  <text x="600" y="45" fill="#e5e7eb" font-size="22" font-weight="700" text-anchor="middle">organization-name "autonetops-lab"  ·  vbond 203.0.113.10</text>
+  <text x="600" y="72" fill="#94a3b8" font-size="15" text-anchor="middle">iguais em todos os dispositivos da rede</text>
+
+  <!-- site 100 -->
+  <rect x="60" y="110" width="560" height="380" rx="16" fill="#111a2e" stroke="#334155"/>
+  <text x="90" y="148" fill="#fbbf24" font-size="20" font-weight="700">site-id 100</text>
+  <text x="90" y="172" fill="#94a3b8" font-size="15">Datacenter São Paulo</text>
+  <rect x="100" y="230" width="210" height="110" rx="12" fill="#0e2a33" stroke="#22d3ee" stroke-width="2.5"/>
+  <text x="205" y="265" fill="#e5e7eb" font-size="18" font-weight="700" text-anchor="middle">dc-edge-01</text>
+  <text x="205" y="292" fill="#67e8f9" font-size="16" text-anchor="middle" font-family="monospace">system-ip</text>
+  <text x="205" y="316" fill="#67e8f9" font-size="16" text-anchor="middle" font-family="monospace">10.255.0.1</text>
+  <rect x="370" y="230" width="210" height="110" rx="12" fill="#0e2a33" stroke="#22d3ee" stroke-width="2.5"/>
+  <text x="475" y="265" fill="#e5e7eb" font-size="18" font-weight="700" text-anchor="middle">dc-edge-02</text>
+  <text x="475" y="292" fill="#67e8f9" font-size="16" text-anchor="middle" font-family="monospace">system-ip</text>
+  <text x="475" y="316" fill="#67e8f9" font-size="16" text-anchor="middle" font-family="monospace">10.255.0.2</text>
+  <line x1="310" y1="285" x2="370" y2="285" stroke="#f87171" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="340" y="212" fill="#f87171" font-size="15" text-anchor="middle">mesmo site-id: sem túnel entre eles</text>
+
+  <!-- site 200 -->
+  <rect x="700" y="110" width="440" height="380" rx="16" fill="#111a2e" stroke="#334155"/>
+  <text x="730" y="148" fill="#fbbf24" font-size="20" font-weight="700">site-id 200</text>
+  <text x="730" y="172" fill="#94a3b8" font-size="15">Filial Campinas</text>
+  <rect x="815" y="230" width="210" height="110" rx="12" fill="#0e2a33" stroke="#22d3ee" stroke-width="2.5"/>
+  <text x="920" y="265" fill="#e5e7eb" font-size="18" font-weight="700" text-anchor="middle">br200-edge-01</text>
+  <text x="920" y="292" fill="#67e8f9" font-size="16" text-anchor="middle" font-family="monospace">system-ip</text>
+  <text x="920" y="316" fill="#67e8f9" font-size="16" text-anchor="middle" font-family="monospace">10.255.2.1</text>
+
+  <!-- tunnels between sites -->
+  <path d="M580,265 C680,200 740,200 815,265" fill="none" stroke="#34d399" stroke-width="3"/>
+  <path d="M310,320 C450,470 700,470 815,320" fill="none" stroke="#34d399" stroke-width="3"/>
+  <text x="920" y="420" fill="#34d399" font-size="15" text-anchor="middle">sites diferentes: túneis IPsec</text>
+</svg>
