@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="600" fill="#0b1220"/>
+<rect x="30" y="30" width="360" height="540" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="210" y="72" fill="#f87171" font-size="20" text-anchor="middle" font-weight="700">1. Perímetro</text>
+<text x="210" y="508" fill="#94a3b8" font-size="16" text-anchor="middle">protege a borda;</text>
+<text x="210" y="532" fill="#94a3b8" font-size="16" text-anchor="middle">dentro, movimento livre</text>
+<rect x="70" y="110" width="280" height="350" rx="18" fill="none" stroke="#f87171" stroke-width="7"/>
+<line x1="140" y1="190" x2="280" y2="190" stroke="#f87171" stroke-width="2"/>
+<line x1="140" y1="190" x2="140" y2="380" stroke="#f87171" stroke-width="2"/>
+<line x1="140" y1="190" x2="280" y2="380" stroke="#f87171" stroke-width="2"/>
+<line x1="280" y1="190" x2="140" y2="380" stroke="#f87171" stroke-width="2"/>
+<line x1="280" y1="190" x2="280" y2="380" stroke="#f87171" stroke-width="2"/>
+<line x1="140" y1="380" x2="280" y2="380" stroke="#f87171" stroke-width="2"/>
+<rect x="92" y="162" width="96" height="56" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="140.0" y="195.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">PDV</text>
+<rect x="232" y="162" width="96" height="56" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="280.0" y="195.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">Câmera</text>
+<rect x="92" y="352" width="96" height="56" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="140.0" y="385.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">Usuário</text>
+<rect x="232" y="352" width="96" height="56" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="280.0" y="385.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">ERP</text>
+<rect x="420" y="30" width="360" height="540" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="600" y="72" fill="#fbbf24" font-size="20" text-anchor="middle" font-weight="700">2. Por sessão</text>
+<text x="600" y="508" fill="#94a3b8" font-size="16" text-anchor="middle">autentica e autoriza</text>
+<text x="600" y="532" fill="#94a3b8" font-size="16" text-anchor="middle">cada usuário e dispositivo</text>
+<rect x="445" y="135" width="95" height="60" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="492.5" y="170.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">PDV</text>
+<line x1="540" y1="165" x2="578" y2="165" stroke="#64748b" stroke-width="2.5"/>
+<rect x="580" y="137" width="56" height="56" rx="12" fill="#1f1908" stroke="#fbbf24" stroke-width="2.5"/>
+<text x="608.0" y="170.25" fill="#fde68a" font-size="15" text-anchor="middle" font-weight="700">OK?</text>
+<line x1="638" y1="165" x2="663" y2="283" stroke="#34d399" stroke-width="3"/>
+<rect x="445" y="260" width="95" height="60" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="492.5" y="295.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">Usuário</text>
+<line x1="540" y1="290" x2="578" y2="290" stroke="#64748b" stroke-width="2.5"/>
+<rect x="580" y="262" width="56" height="56" rx="12" fill="#1f1908" stroke="#fbbf24" stroke-width="2.5"/>
+<text x="608.0" y="295.25" fill="#fde68a" font-size="15" text-anchor="middle" font-weight="700">OK?</text>
+<line x1="638" y1="290" x2="663" y2="295" stroke="#34d399" stroke-width="3"/>
+<rect x="445" y="385" width="95" height="60" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="492.5" y="420.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">Câmera</text>
+<line x1="540" y1="415" x2="578" y2="415" stroke="#64748b" stroke-width="2.5"/>
+<rect x="580" y="387" width="56" height="56" rx="12" fill="#1f1908" stroke="#fbbf24" stroke-width="2.5"/>
+<text x="608.0" y="420.25" fill="#fde68a" font-size="15" text-anchor="middle" font-weight="700">OK?</text>
+<line x1="649" y1="404" x2="671" y2="426" stroke="#f87171" stroke-width="5"/>
+<line x1="649" y1="426" x2="671" y2="404" stroke="#f87171" stroke-width="5"/>
+<rect x="665" y="240" width="92" height="100" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="711.0" y="296.3" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">ERP</text>
+<rect x="810" y="30" width="360" height="540" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="990" y="72" fill="#34d399" font-size="20" text-anchor="middle" font-weight="700">3. Zero Trust</text>
+<text x="990" y="508" fill="#94a3b8" font-size="16" text-anchor="middle">cada acesso é avaliado</text>
+<text x="990" y="532" fill="#94a3b8" font-size="16" text-anchor="middle">o tempo todo, pelo contexto</text>
+<rect x="860" y="105" width="260" height="44" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="990.0" y="132.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">identidade</text>
+<rect x="860" y="161" width="260" height="44" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="990.0" y="188.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">estado do dispositivo</text>
+<rect x="860" y="217" width="260" height="44" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="990.0" y="244.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">local e horário</text>
+<rect x="860" y="273" width="260" height="44" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="990.0" y="300.6" fill="#e2e8f0" font-size="16" text-anchor="middle" font-weight="700">comportamento</text>
+<line x1="990" y1="320" x2="990" y2="342" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="880" y="345" width="220" height="50" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="990.0" y="375.95" fill="#d1fae5" font-size="17" text-anchor="middle" font-weight="700">decisão de acesso</text>
+<line x1="990" y1="395" x2="990" y2="417" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="880" y="420" width="220" height="48" rx="12" fill="#0c2a30" stroke="#22d3ee" stroke-width="2.5"/>
+<text x="990.0" y="449.95" fill="#cffafe" font-size="17" text-anchor="middle" font-weight="700">só o necessário</text>
+</svg>

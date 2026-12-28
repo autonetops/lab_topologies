@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="600" fill="#0b1220"/>
+<line x1="110" y1="500" x2="1120" y2="500" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<line x1="110" y1="500" x2="110" y2="50" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<path d="M180,440 C300,190 420,150 640,125 S950,105 1080,102" fill="none" stroke="#34d399" stroke-width="5"/>
+<path d="M180,470 C450,450 700,400 860,270 S1040,110 1075,60" fill="none" stroke="#f87171" stroke-width="5"/>
+<text x="420" y="130" fill="#34d399" font-size="19" text-anchor="middle" font-weight="700">disponibilidade</text>
+<text x="800" y="395" fill="#f87171" font-size="19" text-anchor="start" font-weight="700">custo e complexidade</text>
+<line x1="200" y1="494" x2="200" y2="506" stroke="#94a3b8" stroke-width="3"/>
+<text x="200" y="532" fill="#e2e8f0" font-size="17" text-anchor="middle">1 link</text>
+<text x="200" y="554" fill="#e2e8f0" font-size="17" text-anchor="middle"></text>
+<line x1="450" y1="494" x2="450" y2="506" stroke="#94a3b8" stroke-width="3"/>
+<text x="450" y="532" fill="#e2e8f0" font-size="17" text-anchor="middle">2 links</text>
+<text x="450" y="554" fill="#e2e8f0" font-size="17" text-anchor="middle"></text>
+<line x1="720" y1="494" x2="720" y2="506" stroke="#94a3b8" stroke-width="3"/>
+<text x="720" y="532" fill="#e2e8f0" font-size="17" text-anchor="middle">2 links +</text>
+<text x="720" y="554" fill="#e2e8f0" font-size="17" text-anchor="middle">2 roteadores</text>
+<line x1="1000" y1="494" x2="1000" y2="506" stroke="#94a3b8" stroke-width="3"/>
+<text x="1000" y="532" fill="#e2e8f0" font-size="17" text-anchor="middle">3 ou mais</text>
+<text x="1000" y="554" fill="#e2e8f0" font-size="17" text-anchor="middle">links</text>
+<rect x="430" y="60" width="290" height="440" fill="#fbbf24" opacity="0.10"/>
+<text x="575" y="300" fill="#fde68a" font-size="18" text-anchor="middle" font-weight="700">ponto de equilíbrio:</text>
+<text x="575" y="326" fill="#fde68a" font-size="16" text-anchor="middle">quem define é o negócio</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="520" fill="#0b1220"/>
+<rect x="365" y="40" width="130" height="430" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="430" y="75" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Orçamento</text>
+<rect x="545" y="40" width="130" height="430" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="610" y="75" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Prazo</text>
+<rect x="725" y="40" width="130" height="430" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="790" y="75" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Equipe</text>
+<rect x="905" y="40" width="130" height="430" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="970" y="75" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Local</text>
+<rect x="40" y="108" width="250" height="84" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="165" y="156" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Segundo MPLS</text>
+<line x1="292" y1="150" x2="408" y2="150" stroke="#64748b" stroke-width="4"/>
+<line x1="419" y1="139" x2="441" y2="161" stroke="#f87171" stroke-width="5"/>
+<line x1="419" y1="161" x2="441" y2="139" stroke="#f87171" stroke-width="5"/>
+<rect x="40" y="228" width="250" height="84" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="165" y="264" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">SD-WAN operado</text>
+<text x="165" y="288" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">pela equipe</text>
+<line x1="292" y1="270" x2="768" y2="270" stroke="#64748b" stroke-width="4"/>
+<line x1="779" y1="259" x2="801" y2="281" stroke="#f87171" stroke-width="5"/>
+<line x1="779" y1="281" x2="801" y2="259" stroke="#f87171" stroke-width="5"/>
+<rect x="40" y="348" width="250" height="84" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="165" y="384" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">Internet + VPN</text>
+<text x="165" y="408" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">como segundo link</text>
+<line x1="292" y1="390" x2="1040" y2="390" stroke="#34d399" stroke-width="4"/>
+<rect x="1042" y="355" width="130" height="70" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="1107.0" y="396.3" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">Viável</text>
+</svg>

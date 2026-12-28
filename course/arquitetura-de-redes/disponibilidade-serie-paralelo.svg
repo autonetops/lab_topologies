@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="560" fill="#0b1220"/>
+<text x="40" y="55" fill="#f87171" font-size="19" text-anchor="start" font-weight="700">EM SÉRIE: tudo precisa funcionar</text>
+<rect x="80" y="95" width="230" height="90" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="195.0" y="135.8" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Roteador</text>
+<text x="195.0" y="156.8" fill="#94a3b8" font-size="15" text-anchor="middle">99,9%</text>
+<line x1="310" y1="140" x2="480" y2="140" stroke="#64748b" stroke-width="2.5"/>
+<rect x="480" y="95" width="230" height="90" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="595.0" y="135.8" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Link</text>
+<text x="595.0" y="156.8" fill="#94a3b8" font-size="15" text-anchor="middle">99,9%</text>
+<line x1="710" y1="140" x2="860" y2="140" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="870" y="85" width="280" height="110" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="1010.0" y="138.6" fill="#fecaca" font-size="26" text-anchor="middle" font-weight="700">≈ 99,8%</text>
+<text x="1010.0" y="159.6" fill="#94a3b8" font-size="15" text-anchor="middle">cerca de 17,5 h fora por ano</text>
+<line x1="40" y1="245" x2="1160" y2="245" stroke="#1f2a44" stroke-width="2"/>
+<text x="40" y="295" fill="#34d399" font-size="19" text-anchor="start" font-weight="700">EM PARALELO: basta um funcionar</text>
+<rect x="80" y="375" width="150" height="90" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="155.0" y="426.3" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Loja</text>
+<line x1="230" y1="405" x2="390" y2="360" stroke="#64748b" stroke-width="2.5"/>
+<line x1="230" y1="435" x2="390" y2="480" stroke="#64748b" stroke-width="2.5"/>
+<rect x="390" y="315" width="250" height="85" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="515.0" y="353.3" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Link A</text>
+<text x="515.0" y="374.3" fill="#94a3b8" font-size="15" text-anchor="middle">99%</text>
+<rect x="390" y="440" width="250" height="85" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="515.0" y="478.3" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Link B</text>
+<text x="515.0" y="499.3" fill="#94a3b8" font-size="15" text-anchor="middle">99%</text>
+<line x1="640" y1="360" x2="860" y2="410" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="640" y1="480" x2="860" y2="430" stroke="#64748b" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="870" y="365" width="280" height="110" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="1010.0" y="418.6" fill="#d1fae5" font-size="26" text-anchor="middle" font-weight="700">99,99%</text>
+<text x="1010.0" y="439.6" fill="#94a3b8" font-size="15" text-anchor="middle">cerca de 53 min fora por ano</text>
+<text x="1010" y="510" fill="#94a3b8" font-size="15" text-anchor="middle">só se as falhas forem independentes</text>
+<text x="1010" y="531" fill="#94a3b8" font-size="15" text-anchor="middle">e a troca for automática</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="640" fill="#0b1220"/>
+<rect x="130" y="40" width="230" height="80" rx="12" fill="#1f1908" stroke="#fbbf24" stroke-width="2.5"/>
+<text x="245.0" y="86.3" fill="#fde68a" font-size="18" text-anchor="middle" font-weight="700">NEGÓCIO</text>
+<text x="390" y="87" fill="#e2e8f0" font-size="20" text-anchor="start">não perder venda quando o link da loja cai</text>
+<line x1="270" y1="120" x2="270" y2="152" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="180" y="154" width="230" height="80" rx="12" fill="#22101b" stroke="#f472b6" stroke-width="2.5"/>
+<text x="295.0" y="200.3" fill="#fbcfe8" font-size="18" text-anchor="middle" font-weight="700">APLICAÇÃO</text>
+<text x="440" y="201" fill="#e2e8f0" font-size="20" text-anchor="start">o PDV na nuvem responde mesmo com queda de link</text>
+<line x1="320" y1="234" x2="320" y2="266" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="230" y="268" width="230" height="80" rx="12" fill="#17112a" stroke="#a78bfa" stroke-width="2.5"/>
+<text x="345.0" y="314.3" fill="#ddd6fe" font-size="18" text-anchor="middle" font-weight="700">FUNCIONAL</text>
+<text x="490" y="315" fill="#e2e8f0" font-size="20" text-anchor="start">a loja troca de link sozinha</text>
+<line x1="370" y1="348" x2="370" y2="380" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="280" y="382" width="230" height="80" rx="12" fill="#0c2a30" stroke="#22d3ee" stroke-width="2.5"/>
+<text x="395.0" y="428.3" fill="#cffafe" font-size="18" text-anchor="middle" font-weight="700">TÉCNICO</text>
+<text x="540" y="429" fill="#e2e8f0" font-size="20" text-anchor="start">segundo link e tráfego criptografado</text>
+<line x1="420" y1="462" x2="420" y2="494" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="330" y="496" width="230" height="80" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="445.0" y="542.3" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">TECNOLOGIA</text>
+<text x="590" y="543" fill="#e2e8f0" font-size="20" text-anchor="start">VPN, SD-WAN... só agora se escolhe</text>
+<line x1="60" y1="60" x2="60" y2="570" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<text x="60" y="605" fill="#94a3b8" font-size="16" text-anchor="middle">top-down</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="560" fill="#0b1220"/>
+<rect x="30" y="30" width="555" height="500" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="307" y="70" fill="#f87171" font-size="18" text-anchor="middle" font-weight="700">INDESEJADO: funções caem juntas</text>
+<rect x="70" y="115" width="200" height="80" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="170.0" y="150.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">Internet</text>
+<text x="170.0" y="171.8" fill="#94a3b8" font-size="15" text-anchor="middle">fora</text>
+<rect x="345" y="115" width="200" height="80" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="445.0" y="150.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">VPN das lojas</text>
+<text x="445.0" y="171.8" fill="#94a3b8" font-size="15" text-anchor="middle">fora</text>
+<line x1="170" y1="195" x2="250" y2="300" stroke="#f87171" stroke-width="3"/>
+<line x1="445" y1="195" x2="365" y2="300" stroke="#f87171" stroke-width="3"/>
+<rect x="157" y="300" width="300" height="110" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="307.0" y="350.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">Par de firewalls</text>
+<text x="307.0" y="371.8" fill="#94a3b8" font-size="15" text-anchor="middle">mesmo software nos dois</text>
+<text x="307" y="460" fill="#e2e8f0" font-size="16" text-anchor="middle">um bug em uma função derruba as duas,</text>
+<text x="307" y="484" fill="#e2e8f0" font-size="16" text-anchor="middle">mesmo com dois equipamentos</text>
+<rect x="615" y="30" width="555" height="500" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="892" y="70" fill="#34d399" font-size="18" text-anchor="middle" font-weight="700">DESEJADO: o lado A cai inteiro</text>
+<rect x="792" y="95" width="200" height="60" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="892.0" y="131.3" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Internet</text>
+<rect x="792" y="395" width="200" height="60" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="892.0" y="431.3" fill="#e2e8f0" font-size="18" text-anchor="middle" font-weight="700">Rede interna</text>
+<line x1="850" y1="155" x2="755" y2="230" stroke="#f87171" stroke-width="4" stroke-dasharray="6 6"/>
+<line x1="755" y1="320" x2="850" y2="395" stroke="#f87171" stroke-width="4" stroke-dasharray="6 6"/>
+<rect x="650" y="230" width="210" height="90" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="755.0" y="270.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">Roteador A</text>
+<text x="755.0" y="291.8" fill="#94a3b8" font-size="15" text-anchor="middle">sai de operação</text>
+<line x1="935" y1="155" x2="1030" y2="230" stroke="#34d399" stroke-width="4"/>
+<line x1="1030" y1="320" x2="935" y2="395" stroke="#34d399" stroke-width="4"/>
+<rect x="925" y="230" width="210" height="90" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="1030.0" y="270.8" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">Roteador B</text>
+<text x="1030.0" y="291.8" fill="#94a3b8" font-size="15" text-anchor="middle">assume tudo</text>
+<line x1="791" y1="346" x2="813" y2="368" stroke="#f87171" stroke-width="5"/>
+<line x1="791" y1="368" x2="813" y2="346" stroke="#f87171" stroke-width="5"/>
+<text x="892" y="492" fill="#e2e8f0" font-size="16" text-anchor="middle">a interface interna falha e a externa sai junto</text>
+</svg>

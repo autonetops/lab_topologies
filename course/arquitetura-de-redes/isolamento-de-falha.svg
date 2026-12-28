@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<rect width="1200" height="600" fill="#0b1220"/>
+<rect x="30" y="30" width="555" height="540" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="307" y="70" fill="#f87171" font-size="18" text-anchor="middle" font-weight="700">ANTES: a mesma Layer 2 em todos os locais</text>
+<line x1="145" y1="170" x2="307" y2="310" stroke="#f87171" stroke-width="5"/>
+<line x1="470" y1="170" x2="307" y2="310" stroke="#f87171" stroke-width="5"/>
+<line x1="145" y1="460" x2="307" y2="310" stroke="#f87171" stroke-width="5"/>
+<line x1="470" y1="460" x2="307" y2="310" stroke="#f87171" stroke-width="5"/>
+<rect x="227" y="270" width="160" height="80" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="307.0" y="305.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">Switches</text>
+<text x="307.0" y="326.8" fill="#94a3b8" font-size="15" text-anchor="middle">principais</text>
+<rect x="65" y="120" width="160" height="100" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="145.0" y="165.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">CD Norte</text>
+<text x="145.0" y="186.8" fill="#94a3b8" font-size="15" text-anchor="middle">loop aqui</text>
+<rect x="390" y="120" width="160" height="100" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="470.0" y="165.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">CD Sul</text>
+<text x="470.0" y="186.8" fill="#94a3b8" font-size="15" text-anchor="middle">afetado</text>
+<rect x="65" y="410" width="160" height="100" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="145.0" y="455.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">Sede</text>
+<text x="145.0" y="476.8" fill="#94a3b8" font-size="15" text-anchor="middle">afetado</text>
+<rect x="390" y="410" width="160" height="100" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="470.0" y="455.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">DC</text>
+<text x="470.0" y="476.8" fill="#94a3b8" font-size="15" text-anchor="middle">afetado</text>
+<text x="307" y="548" fill="#e2e8f0" font-size="16" text-anchor="middle">a tempestade alcança os quatro locais</text>
+<rect x="615" y="30" width="555" height="540" rx="12" fill="#131c2e" stroke="#64748b" stroke-width="2.5"/>
+<text x="892" y="70" fill="#34d399" font-size="18" text-anchor="middle" font-weight="700">DEPOIS: Layer 3 entre os locais</text>
+<line x1="730" y1="170" x2="892" y2="310" stroke="#22d3ee" stroke-width="3"/>
+<line x1="1055" y1="170" x2="892" y2="310" stroke="#22d3ee" stroke-width="3"/>
+<line x1="730" y1="460" x2="892" y2="310" stroke="#22d3ee" stroke-width="3"/>
+<line x1="1055" y1="460" x2="892" y2="310" stroke="#22d3ee" stroke-width="3"/>
+<rect x="812" y="270" width="160" height="80" rx="12" fill="#0c2a30" stroke="#22d3ee" stroke-width="2.5"/>
+<text x="892.0" y="305.8" fill="#cffafe" font-size="18" text-anchor="middle" font-weight="700">Roteamento</text>
+<text x="892.0" y="326.8" fill="#94a3b8" font-size="15" text-anchor="middle">entre locais</text>
+<rect x="650" y="120" width="160" height="100" rx="12" fill="#2c1214" stroke="#f87171" stroke-width="2.5"/>
+<text x="730.0" y="165.8" fill="#fecaca" font-size="18" text-anchor="middle" font-weight="700">CD Norte</text>
+<text x="730.0" y="186.8" fill="#94a3b8" font-size="15" text-anchor="middle">loop aqui</text>
+<rect x="975" y="120" width="160" height="100" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="1055.0" y="165.8" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">CD Sul</text>
+<text x="1055.0" y="186.8" fill="#94a3b8" font-size="15" text-anchor="middle">segue normal</text>
+<rect x="650" y="410" width="160" height="100" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="730.0" y="455.8" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">Sede</text>
+<text x="730.0" y="476.8" fill="#94a3b8" font-size="15" text-anchor="middle">segue normal</text>
+<rect x="975" y="410" width="160" height="100" rx="12" fill="#0b2a20" stroke="#34d399" stroke-width="2.5"/>
+<text x="1055.0" y="455.8" fill="#d1fae5" font-size="18" text-anchor="middle" font-weight="700">DC</text>
+<text x="1055.0" y="476.8" fill="#94a3b8" font-size="15" text-anchor="middle">segue normal</text>
+<text x="892" y="548" fill="#e2e8f0" font-size="16" text-anchor="middle">a falha fica no CD Norte</text>
+</svg>
